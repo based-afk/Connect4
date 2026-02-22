@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect 4</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="level-title">Connect 4</h1>
+
+    <div class="info-bar">
+      <div class="player-indicator">
+        <span class="current-disc red-disc" id="disc-indicator"></span>
+        <span id="current-player">Red's Turn</span>
+      </div>
+      <button class="btn-restart" id="btn-restart">Restart</button>
+    </div>
+
+    <div class="game-area">
+      <div class="board-container">
+        <div class="column-selectors" id="column-selectors"></div>
+        <div class="board" id="board"></div>
+      </div>
+
+      <div class="side-panel hidden" id="side-panel">
+        <div class="side-panel-content">
+          <h2 id="message-text"></h2>
+          <button class="btn-restart" id="btn-play-again">Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
